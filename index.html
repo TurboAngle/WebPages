@@ -276,46 +276,29 @@
                 max-width: 36em;
             }
 
-            /* 参加手順 */
+            /* 参加方法 */
             .steps {
                 background: linear-gradient(180deg, var(--char), #220b07);
             }
-            ol {
-                list-style: none;
-                margin: 0;
-                padding: 0;
+            .join-methods {
                 display: grid;
-                gap: 0;
+                gap: 18px;
                 max-width: 640px;
             }
-            li {
-                display: grid;
-                grid-template-columns: 56px 1fr;
-                gap: 18px;
-                padding: 22px 0;
-                border-left: 3px solid var(--blood);
-                padding-left: 20px;
-                position: relative;
+            .join-method {
+                padding: 20px 22px;
+                border-left: 3px solid var(--fire);
+                background: rgba(20, 8, 7, 0.55);
             }
-            li:nth-child(2) {
-                border-left-color: var(--red);
-            }
-            li:nth-child(3) {
-                border-left-color: var(--fire);
-            }
-            li:nth-child(4) {
+            .join-method:nth-child(2) {
                 border-left-color: var(--gold);
             }
-            li .n {
-                font-size: 2.2rem;
-                line-height: 1;
-                color: var(--fire);
-            }
-            li h3 {
+            .join-method h3 {
                 margin: 0 0 4px;
                 font-size: 1.1rem;
+                color: var(--gold);
             }
-            li p {
+            .join-method p {
                 margin: 0;
                 color: var(--ash-dim);
             }
@@ -336,10 +319,6 @@
                 .ip {
                     width: 100%;
                     justify-content: space-between;
-                }
-                li {
-                    grid-template-columns: 40px 1fr;
-                    gap: 12px;
                 }
             }
             @media (prefers-reduced-motion: reduce) {
@@ -370,7 +349,6 @@
                         ></span
                     >
                 </h1>
-                <p class="lead">とある学生が趣味で作ったサーバー</p>
                 <div class="ip-row">
                     <div class="ip">
                         <code id="addr">turboangle.net</code
@@ -395,45 +373,19 @@
 <section class="steps" id="join">
             <div class="wrap">
                 <h2 class="display">参加方法</h2>
-                <p class="sub">4ステップで入れます。</p>
-                <ol>
-                    <li>
-                        <span class="n display">1</span>
-                        <div>
-                            <h3>ゲームを起動する</h3>
-                            <p>
-                                対応バージョンでゲームを開き、マルチプレイを選びます。
-                            </p>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="n display">2</span>
-                        <div>
-                            <h3>サーバーを追加する</h3>
-                            <p>
-                                「サーバーを追加」に、上のアドレスを貼り付けます。
-                            </p>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="n display">3</span>
-                        <div>
-                            <h3>サーバーに入る</h3>
-                            <p>
-                                一覧から TurboAngle Network を選んで接続します。
-                            </p>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="n display">4</span>
-                        <div>
-                            <h3>ルールを読んで遊ぶ</h3>
-                            <p>
-                                最初のロビーでルールを確認したら、あとは自由に楽しめます。
-                            </p>
-                        </div>
-                    </li>
-                </ol>
+                <div class="join-methods">
+                    <div class="join-method">
+                        <h3>Java版:</h3>
+                        <p>サーバーアドレス: turboangle.net</p>
+                    </div>
+                    <div class="join-method">
+                        <h3>統合版:</h3>
+                        <p>
+                            「TurboAngle」をフレンド追加して<br />
+                            少し待つとフレンドのワールドから参加可能！
+                        </p>
+                    </div>
+                </div>
             </div>
         </section>
 
